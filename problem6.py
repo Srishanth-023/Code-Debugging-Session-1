@@ -13,3 +13,8 @@ def is_balanced(s):
 
 print(is_balanced("()[]{}"))
 print(is_balanced("(]"))
+print(is_balanced("([)]"))
+print(is_balanced("{[]}"))  
+print(is_balanced("((()))"))
+print(is_balanced("((())"))
+
