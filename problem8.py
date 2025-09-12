@@ -2,10 +2,13 @@
 
 def rotate(matrix):
     n = len(matrix)
+    # Transpose the matrix
     for i in range(n):
         for j in range(i, n):
             matrix[i][j], matrix[j][i] = matrix[j][i], matrix[i][j]
-    matrix.reverse()
+    # Reverse each row to rotate 90 degrees clockwise
+    for row in matrix:
+        row.reverse()
     return matrix
 
 print(rotate([[1,2,3],[4,5,6],[7,8,9]]))
