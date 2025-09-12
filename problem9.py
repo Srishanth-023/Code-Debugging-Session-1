@@ -3,7 +3,8 @@
 def subsets(nums):
     result = [[]]
     for num in nums:
-        for subset in result:
+        # iterate over a copy of result to avoid modifying the list during iteration
+        for subset in result[:]:
             result.append(subset + [num])
     return result
 
