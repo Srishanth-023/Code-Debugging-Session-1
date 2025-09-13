@@ -3,8 +3,7 @@
 import string
 
 def word_frequency(sentence):
-    translator = str.maketrans('', '', string.punctuation)
-    sentence = sentence.translate(translator).lower()
+    sentence = sentence.translate(str.maketrans('', '', string.punctuation)).lower()
     words = sentence.split()
     freq = {}
     for word in words:
